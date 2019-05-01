@@ -17,5 +17,6 @@
 
 Для численного решения граничных задач в спектральном решателе надо установить PETSc (читается как ПЭТ-си). Для этого скачаем дистрибутив с сайта разработчика https://www.mcs.anl.gov/petsc/download/index.html
 Для DAMASK 2.0.3 необходим PETSc версии 3.10.x. Разархивируем дистрибутив в любую удобную директорию, например Home (`/home/$USER/petsc-3.10.5`). И скомпилируем его из этой папки коммандой
-
-``
+```
+`./configure     --with-fc=gfortran --with-cc=gcc --with-cxx=g++     --download-mpich  --download-cmake    --download-fftw  --download-pnetcdf   --download-hdf5     --download-fblaslapack     --download-chaco      --download-exodusii     --download-hypre     --download-metis     --download-ml     --download-mumps     --download-netcdf     --download-parmetis     --download-scalapack     --download-suitesparse     --download-superlu     --download-superlu_dist     --download-triangle     --download-zlib     --with-cxx-dialect=C++11     --with-c2html=0     --with-debugging=0     --with-ssl=0     --with-x=0     COPTFLAGS="-O3 -xHost -no-prec-div" CXXOPTFLAGS="-O3 -xHost -no-prec-div" FOPTFLAGS="-O3 -xHost -no-prec-div"     PETSC_ARCH=gfortran PETSC_DIR=`pwd``
+```
